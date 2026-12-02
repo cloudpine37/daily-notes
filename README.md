@@ -5,6 +5,7 @@
 
 | 日期 | 类型 | 标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-02 | repo | pnpm/pnpm | [repos/2026/2026-12-02-pnpm-pnpm.md](repos/2026/2026-12-02-pnpm-pnpm.md) |
 | 2026-12-01 | repo | RustCrypto/RSA | [repos/2026/2026-12-01-RustCrypto-RSA.md](repos/2026/2026-12-01-RustCrypto-RSA.md) |
 | 2026-11-28 | essay | 读代码这件小事 | [essays/2026/2026-11-28.md](essays/2026/2026-11-28.md) |
 | 2026-11-15 | essay | 读代码，而不是只读书 | [essays/2026/2026-11-15.md](essays/2026/2026-11-15.md) |
