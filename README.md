@@ -5,6 +5,7 @@
 
 | 日期 | 类型 | 标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-14 | repo | curl/curl | [repos/2026/2026-12-14-curl-curl.md](repos/2026/2026-12-14-curl-curl.md) |
 | 2026-12-13 | essay | 自动化之后，还剩什么 | [essays/2026/2026-12-13.md](essays/2026/2026-12-13.md) |
 | 2026-12-11 | repo | microsoft/vscode | [repos/2026/2026-12-11-microsoft-vscode.md](repos/2026/2026-12-11-microsoft-vscode.md) |
 | 2026-12-09 | repo | python/cpython | [repos/2026/2026-12-09-python-cpython.md](repos/2026/2026-12-09-python-cpython.md) |
