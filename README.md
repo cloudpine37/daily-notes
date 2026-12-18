@@ -5,6 +5,7 @@
 
 | 日期 | 类型 | 标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-18 | repo | microsoft/TypeScript | [repos/2026/2026-12-18-microsoft-TypeScript.md](repos/2026/2026-12-18-microsoft-TypeScript.md) |
 | 2026-12-17 | repo | redis/redis | [repos/2026/2026-12-17-redis-redis.md](repos/2026/2026-12-17-redis-redis.md) |
 | 2026-12-15 | repo | eslint/eslint | [repos/2026/2026-12-15-eslint-eslint.md](repos/2026/2026-12-15-eslint-eslint.md) |
 | 2026-12-14 | repo | curl/curl | [repos/2026/2026-12-14-curl-curl.md](repos/2026/2026-12-14-curl-curl.md) |
